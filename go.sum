@@ -383,8 +383,8 @@ github.com/spaolacci/murmur3 v1.1.0 h1:7c1g84S4BPRrfL5Xrdp6fOJ206sU9y293DDHaoy0b
 github.com/spaolacci/murmur3 v1.1.0/go.mod h1:JwIasOWyU6f++ZhiEuf87xNszmSA2myDM2Kzu9HwQUA=
 github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+wExME=
 github.com/stretchr/objx v0.4.0/go.mod h1:YvHI0jy2hoMjB+UWwv71VJQ9isScKT/TqJzVSSt89Yw=
-github.com/stretchr/objx v0.5.3 h1:jmXUvGomnU1o3W/V5h2VEradbpJDwGrzugQQvL0POH4=
-github.com/stretchr/objx v0.5.3/go.mod h1:rDQraq+vQZU7Fde9LOZLr8Tax6zZvy4kuNKF+QYS+U0=
+github.com/stretchr/objx v0.8.0 h1:rm9oMkeprG/wHifkZP4EuDww9S0mvEaQ/p9cXTNT4cw=
+github.com/stretchr/objx v0.8.0/go.mod h1:xSzHnPHkdEv7vtgdQej8atlCuU1mdX+ELge8bn0hCsE=
 github.com/stretchr/testify v1.7.1/go.mod h1:6Fq8oRcR53rry900zMqJjRRixrwX3KX962/h/Wwjteg=
 github.com/stretchr/testify v1.8.0/go.mod h1:yNjHg4UonilssWZ8iaSj1OCr/vHnekPRkoO+kdMU+MU=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
@@ -417,8 +417,8 @@ gitlab.com/yawning/tuplehash v0.0.0-20230713102510-df83abbf9a02 h1:qwDnMxjkyLmAF
 gitlab.com/yawning/tuplehash v0.0.0-20230713102510-df83abbf9a02/go.mod h1:JTnUj0mpYiAsuZLmKjTx/ex3AtMowcCgnE7YNyCEP0I=
 go.opentelemetry.io/auto/sdk v1.2.2 h1:ErNn7NW2t1F9CFBLb9iyPMyLRbcEd07l5m/StCe9AEE=
 go.opentelemetry.io/auto/sdk v1.2.2/go.mod h1:Ca3X8ec6gdTYjAirla//dnp05ECtQPfN4Ut74OJLVsQ=
-go.opentelemetry.io/contrib/detectors/aws/ecs v1.47.0 h1:oNVuvzYQVO0K/ewiWQ0QvJHZmBsI+INJP9Jjf5IR3Ek=
-go.opentelemetry.io/contrib/detectors/aws/ecs v1.47.0/go.mod h1:t0yqh9KwU4eVO848zozbZ7M+eFikGaFiKcijt8xHSVs=
+go.opentelemetry.io/contrib/detectors/aws/ecs v1.48.0 h1:Mz642whzFTUAvbVB8x11ToHuCIbgaZQJmcXpTr3Ki0M=
+go.opentelemetry.io/contrib/detectors/aws/ecs v1.48.0/go.mod h1:WL5ThLLvp50N0lYpgNecJ4J/zSbIjAy81K9GZ2moOTM=
 go.opentelemetry.io/contrib/detectors/aws/lambda v0.73.0 h1:jLs/SKuD1iQXb0Pfp1NxeCkWk3ghos4Hqd6v78DDB/o=
 go.opentelemetry.io/contrib/detectors/aws/lambda v0.73.0/go.mod h1:wqC9lQEe2xF7BeKbh3q9Tnf99ZozIRLEjoQhgzPZOuY=
 go.opentelemetry.io/contrib/instrumentation/github.com/aws/aws-lambda-go/otellambda v0.73.0 h1:Uq/gam2exNm68GzxEQ6D0sHEUutHgjza3OpIvvJyzJ8=
