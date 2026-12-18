@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.50.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.0
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.0
-	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.26
+	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.30
 	github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.0
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.0
 	github.com/aws/aws-sdk-go-v2/service/sns v1.50.0
@@ -62,7 +62,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.17 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.17 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.17 // indirect
-	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.48.3 // indirect
+	github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.29 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.18 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.17 // indirect
