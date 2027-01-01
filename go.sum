@@ -24,8 +24,8 @@ github.com/aws/aws-sdk-go-v2/config v1.34.4 h1:qwNWI9hpQodWYxBcHNpS5eheTKVmDmdUp
 github.com/aws/aws-sdk-go-v2/config v1.34.4/go.mod h1:buC1M521gMRakJr+9TQ45tsEqflc/crDZlku0/2vQq4=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.4 h1:6Rp7yBt3lTAj+iUd/yw801BxSvGR2V/AJFRPVLwCnTg=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.4/go.mod h1:lkJarCFXUNXgXTOEs0o8wcDIqghxG12PfEWDpYK+J04=
-github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32 h1:88imZIixz8S3X+FkpXvg6AKRwAnNaFQQzUOiE/hKr8c=
-github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32/go.mod h1:8YglquiWkuT9mTmXlMhLuqk39lq2f24zN/ieGIRd2EI=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.34 h1:isoggZ5BDHBr6K/WtX27NIMG0NzdLzaR4nBLobGiPdg=
+github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.34/go.mod h1:oHdyVCLGcd1/4n7jLW/cfJMZqngSHSXQbOf6mHOyqDg=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.18 h1:EO6HztUE+Eb1D7BuVzv6wNrMJj3ccm/rmoOR4SAnkNI=
 github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.18/go.mod h1:Lo3Mxdfo5+gEjGmx1j6//AykL9/gbhB40ohfKHadpkY=
 github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.21 h1:lKknpd5Sy2+n/M8Ogx97MW3HtdwKK0hn68x+4/YRN+8=
@@ -36,8 +36,8 @@ github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.21 h1:UDxmzvCjLaTlXwR2xED18E1lNQ6
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.21/go.mod h1:g3jhyKTKqMWo63cCaNuYgjhOi6JP/YUD73dB/C+tfsE=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.4 h1:Z2gt4NKPoHw7b+XYtJlO3YFjgdnSqr+nxIohYjm9Woc=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.76.4/go.mod h1:av3EI/qrhWaq+T/7KcCt13fjEajdDVA3+KPv/fCxfIE=
-github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.2 h1:fY0+joP9sn44O1iaul15WGQKwz3Pv1Q1PyTYwbueKF4=
-github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.2/go.mod h1:hJ2HJN3SW5CXWlt5cbCCkY+rQwchGADw5/LlSiJ1ohs=
+github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.4 h1:ZtP5FlNlfxlTD2s1nzIkrf+a94giePKo4P4FFji7xw0=
+github.com/aws/aws-sdk-go-v2/service/dynamodbstreams v1.50.4/go.mod h1:9BlHpcHpD7nZITUXOGZZe8X51sJSRAiuU7RcH3/35kg=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33 h1:sPSsDkI3sJxk2u3lWSEjy6mw5SrMqGRiqbRpmMkrYqo=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.33/go.mod h1:24yxGt+nd18jR99/rKh3pu25wZguyF4zxLHjQxdYg8I=
 github.com/aws/aws-sdk-go-v2/service/internal/checksum v1.11.22 h1:xqpbAWfvlFvHVxas3jwAPQbZQlOPB/uE3SV2zLiBwz0=
