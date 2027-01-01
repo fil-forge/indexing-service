@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/alanshaw/dag-json-gen v0.0.11
 	github.com/aws/aws-lambda-go v1.55.1
-	github.com/aws/aws-sdk-go-v2 v1.51.1
+	github.com/aws/aws-sdk-go-v2 v1.51.3
 	github.com/aws/aws-sdk-go-v2/config v1.34.2
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.2
 	github.com/aws/aws-sdk-go-v2/feature/dynamodb/attributevalue v1.21.32
@@ -13,7 +13,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
 	github.com/aws/aws-sdk-go-v2/service/sns v1.50.2
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.55.2
-	github.com/aws/smithy-go v1.32.0
+	github.com/aws/smithy-go v1.33.0
 	github.com/awslabs/aws-lambda-go-api-proxy v0.16.2
 	github.com/benbjohnson/clock v1.3.5
 	github.com/fil-forge/automobile v0.0.1
